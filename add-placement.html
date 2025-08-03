@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Placement</title>
+    <link rel="stylesheet" href="../public/css/styles.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="mt-5">Add New Placement</h1>
+        <form action="/placements/add" method="POST" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="title">Title</label>
+                <input type="text" class="form-control" id="title" name="title" required>
+            </div>
+            <div class="form-group">
+                <label for="description">Description</label>
+                <textarea class="form-control" id="description" name="description" rows="4" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="companyPoster">Company Poster</label>
+                <input type="file" class="form-control-file" id="companyPoster" name="companyPoster" accept="image/*" required>
+            </div>
+            <div class="form-group">
+                <label for="appLink">Application Link</label>
+                <input type="url" class="form-control" id="appLink" name="appLink" required>
+            </div>
+            <div class="form-group">
+                <label for="mockTestLink">Mock Test Link</label>
+                <input type="url" class="form-control" id="mockTestLink" name="mockTestLink" required>
+            </div>
+            <div class="form-group">
+                <label for="deadline">Deadline</label>
+                <input type="date" class="form-control" id="deadline" name="deadline" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Add Placement</button>
+        </form>
+    </div>
+    <script src="../public/js/scripts.js"></script>
+</body>
+</html>
